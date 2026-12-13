@@ -4,145 +4,227 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Player App</title>
-    <link rel="shortcut icon" href="./assets/logo-white.svg" type="image/x-icon" />
-    <link rel="stylesheet" href="style.css">
+    <link
+      rel="shortcut icon"
+      href="./assets/logo-white.svg"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <header>
       <div class="btn-search">
         <button type="button" class="top-logo" aria-label="Go to home"></button>
-        <button type="button" class="home" aria-label="Go to home"></button>
+        <!-- <button type="button" class="home" aria-label="Go to home"></button> -->
         <div class="search-box">
-        <input
-          type="search"
-          name="search"
-          id="search"
-          placeholder="What shall we play?"
-        /></div>
+          <input
+            type="search"
+            name="search"
+            id="search"
+            placeholder="What shall we play?"
+          />
+        </div>
       </div>
 
       <div class="profile-icon"></div>
     </header>
-    <main>
-        <!-- --- left-side library section --- -->
+
+    <!-- --- new library modal --- -->
+<div class="overlay hide"></div>
+    <form class="new-playlist-modal hide">
+      <button type="button" class="close-btn" aria-label="Close button"></button>
+      <div class="new-playlist__img-title">
+      <div class="library__card-img library__card-img-feed"></div>
+      <p class="new-playlist__p">Create a New Playlist</p></div>
+
+       <div class="select-title">
         
-    
-        <aside class="library">
-            <h2>Library</h2>
-            <div class="tag-wrapper">
-              <div class="category-tag">Liked Songs</div>
-              <div class="category-tag">Podcasts</div>
-              <div class="category-tag">Artists</div>
-            </div>
+      <select name="new-playlist__dropdown" id="new-playlist__dropdown">
+        <option value="" disabled selected hidden>Select a category</option>
+        <option value="Liked Songs">Liked Songs</option>
+        <option value="Podcasts">Podcasts</option>
+        <option value="Audiobook">Audiobook</option>
+        <option value="Artists">Artists</option>
+        <option value="Classical">Classical</option>
+      </select>
+      <label for="new-playlist_title">Title</label>
+      <input type="text" name="new-playlist__title" class="new-playlist__input" id="new-playlist__title">
 
-            <div class="library__card-container">
-        <!-- --- card01 --- -->
-        <div class="library__card-wrapper">
+    </div>
+    <button type="submit" class="submit-btn" aria-label="Create a playlist">Create</button>
+  </form>
+
+    <main>
+      <!-- --- left-side library section --- -->
+
+      <aside class="library">
+        <div class="h2-btn">
+        <h2>Library</h2>
+        <button type="button" class="add-to-fav add-to-library" aria-label="Add to library"></button></div>
+        <div class="tag-wrapper">
+          <div class="category-tag">Liked Songs</div>
+          <div class="category-tag">Podcasts</div>
+          <div class="category-tag">Audiobook</div>
+          <div class="category-tag">Artists</div>
+          <div class="category-tag">Classical</div>
+        </div>
+
+        <div class="library__card-container">
+          <!-- --- card01 --- -->
+          <div class="library__card-wrapper">
             <div class="library__card-img"></div>
-          <div class="library__title-details">
-            <p class="library__card-title">Liked Songs</p>
-            <p class="library__card-details">
-126 songs
-            </p>
+            <div class="library__title-details">
+              <p class="library__card-title">Liked Songs</p>
+              <p class="library__card-details">126 songs</p>
+            </div>
           </div>
 
-        </div>
-
-                <!-- --- card02 --- -->
-        <div class="library__card-wrapper">
+          <!-- --- card02 --- -->
+          <div class="library__card-wrapper">
             <div class="library__card-img library__card-img-podcast"></div>
-          <div class="library__title-details">
-            <p class="library__card-title">Podcast · Talk</p>
-            <p class="library__card-details">
-32 shows
-            </p>
+            <div class="library__title-details">
+              <p class="library__card-title">Podcasts</p>
+              <p class="library__card-details">32 shows</p>
+            </div>
           </div>
 
-        </div>
-
-                        <!-- --- card03 --- -->
-        <div class="library__card-wrapper">
+          <!-- --- card03 --- -->
+          <div class="library__card-wrapper">
             <div class="library__card-img library__card-img-audiobook"></div>
-          <div class="library__title-details">
-            <p class="library__card-title">Audiobook</p>
-            <p class="library__card-details">
-54 shows
-            </p>
+            <div class="library__title-details">
+              <p class="library__card-title">Audiobooks</p>
+              <p class="library__card-details">54 shows</p>
+            </div>
           </div>
 
+                    <!-- --- card04 --- -->
+          <div class="library__card-wrapper">
+            <div class="library__card-img library__card-img-artists"></div>
+            <div class="library__title-details">
+              <p class="library__card-title">Artists</p>
+              <p class="library__card-details">28 artists</p>
+            </div>
+          </div>
+
+                            <!-- --- card05 --- -->
+          <div class="library__card-wrapper">
+            <div class="library__card-img library__card-img-classical"></div>
+            <div class="library__title-details">
+              <p class="library__card-title">Classical</p>
+              <p class="library__card-details">36 works</p>
+            </div>
+          </div>
         </div>
-
-</div>
-
-
-
       </aside>
 
       <!-- --- episode list section --- -->
 
       <section class="list-section">
-<div class="list__title-panel">
-    <div class="list__title-img"></div>
-    <div class="list__title-text">
-    <p class="list__category">Podcast</p>
-    <h1 class="list__title">ill-advised by Bill Nighy</h1>
-    <p class="list__author">EYEPOD STUDIO</p></div>
-</div>
+        <div class="list__title-panel">
+          <div class="list__title-wrapper">
+            <div class="list__title-img"></div>
+            <div class="list__title-text">
+              <p class="list__category">Podcast</p>
+              <h1 class="list__title">ill-advised by Bill Nighy</h1>
+              <p class="list__author">EYEPOD STUDIO</p>
+            </div>
+          </div>
+          <div class="remove"></div>
+        </div>
 
-<div class="list__item-wrapper">
-    <!-- --- item 01 --- -->
-<div class="list__item">
-    <div class="list__item-img"></div>
-    <div class="list__item-text-wrapper">
-        <p class="list__item-title">Procrastination At An Olympic Level</p>
-        <p class="list__item-desc">ill-advised by Bill Nighy is an actual thing!</p>
-        <p class="list__item-date">Oct 9, 2026 · <span class="list__item-state">Finished</span><div class="check-mark"></div></p>
-    </div>
-    <button type="button" class="play-btn" aria-label="Play"></button>
-</div>
+        <div class="list__item-container">
+          <!-- --- item 01 --- -->
+          <div class="list__item">
+            <div class="list__item-info-wrapper">
+              <div class="list__item-img-title">
+                <div class="list__item-img"></div>
+                <p class="list__item-title">
+                  Procrastination At An Olympic Level
+                </p>
+              </div>
+              <div class="list__item-text-wrapper">
+                <p class="list__item-desc">
+                  ill-advised by Bill Nighy is an actual thing!
+                </p>
+                <div class="icon-date">
+                  <div class="list__item-calendar"></div>
+                  <p class="list__item-date">Oct 9, 2026</p>
+                </div>
+              </div>
+            </div>
+            <button type="button" class="play-btn" aria-label="Play"></button>
+          </div>
 
-  <!-- --- item 02 --- -->
-<div class="list__item">
-    <div class="list__item-img"></div>
-    <div class="list__item-text-wrapper">
-        <p class="list__item-title">Procrastination At An Olympic Level</p>
-        <p class="list__item-desc">ill-advised by Bill Nighy is an actual thing!</p>
-        <p class="list__item-date">Oct 9, 2026 · <span class="list__item-state">Finished</span><div class="check-mark"></div></p>
-    </div>
-    <button type="button" class="play-btn" aria-label="Play"></button>
-</div>
-
-</div>
-
+          <!-- --- item 02 --- -->
+          <div class="list__item">
+            <div class="list__item-info-wrapper">
+              <div class="list__item-img-title">
+                <div class="list__item-img"></div>
+                <p class="list__item-title">
+                  There's Nothing Wrong with My Custard
+                </p>
+              </div>
+              <div class="list__item-text-wrapper">
+                <p class="list__item-desc">
+                  On this week's episode, Bill tackles small talk, applications
+                  of marmite.
+                </p>
+                <div class="icon-date">
+                  <div class="list__item-calendar"></div>
+                  <p class="list__item-date">Oct 1, 2026</p>
+                </div>
+              </div>
+            </div>
+            <button type="button" class="play-btn" aria-label="Play"></button>
+          </div>
+        </div>
       </section>
 
       <!-- --- playback control panel --- -->
 
       <section class="playback-section">
-        <div class="playback__img"></div>
-        <div class="playback__text-wrapper">
+        <div class="playback__info">
+          <div class="list__item-img playback__img"></div>
+          <div class="playback__text-wrapper">
             <p class="playback__episode">You're not a Weirdo</p>
             <p class="playback__title">ill-advised by Bill Nighy</p>
-        </div>
-        <div class="playback__controler">
-            <div class="playback__btns">
-                <button type="button" class="previous" aria-label="Go to previous"></button>
-                <button type="button" class="playback__play-btn" aria-label="Play"></button>
-                <button type="button" class="next" aria-label="Go to next"></button>
-            </div>
-            <div class="playback__progress">
-                <p class="playback__beginning">0:00</p>
-                <div class="playback__bar"></div>
-                <p class="playback__beginning">4:10</p>
-            </div>
-            <div class="playback__volume">
-                <div class="playback__volume-icon"></div>
-                <div class="playback__volume-bar"></div>
-            </div>
+          </div>
+          <button
+            type="button"
+            class="add-to-fav"
+            aria-label="Add to favorite"
+          ></button>
         </div>
 
+        <div class="playback__btns-progress">
+          <div class="playback__btns">
+            <button
+              type="button"
+              class="previous"
+              aria-label="Go to previous"
+            ></button>
+            <button
+              type="button"
+              class="play-btn playback__play-btn"
+              aria-label="Play"
+            ></button>
+            <button type="button" class="next" aria-label="Go to next"></button>
+          </div>
+          <div class="playback__progress">
+            <p class="playback__beginning">0:00</p>
+            <div class="playback__bar">
+              <div class="current-progress"></div>
+            </div>
+            <p class="playback__beginning playback__end">4:10</p>
+          </div>
+        </div>
+        <div class="playback__volume">
+          <div class="playback__volume-icon"></div>
+          <div class="playback__bar playback__volume-bar">
+            <div class="current-progress playback__current-volume"></div>
+          </div>
+        </div>
       </section>
-
     </main>
   </body>
 </html>
