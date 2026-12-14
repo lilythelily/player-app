@@ -1,0 +1,93 @@
+
+{
+  "data": [
+    {
+      "id": 1,
+      "show": "ill-advised by Bill Nighy",
+      "creator": "EYEPOD Studios",
+      "cover-url": "../assets/cover/podcasts/ill-advised.png",
+      "episodes": [
+        {
+          "id": 101,
+          "title": "Procrastination At An Olympic Level",
+          "description": "ill-advised by Bill Nighy is an actual thing! Bill is here to answer your questions, from what to do when you don't recognise somebody to his thoughts on clutter.",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "id": 102,
+          "title": "You're Not A Werido",
+          "description": "Bill answers your questions from how to cope with sleepless nights to where to buy the perfect shirt.",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "id": 103,
+          "title": "There's Nothing Wrong with My Custard",
+          "description": "On this week's episode Bill tackles small talk, applications of marmite and how to live a happy life.",
+          "date": "Dec 1, 2026"
+        },
+        {
+          "id": 104,
+          "title": "Help! My Horse is Ignoring Me",
+          "description": "Bill is back to answer your questions from how to cook eggs to communing with your horse",
+          "date": "Nov 23, 2026"
+        },
+        {
+          "id": 105,
+          "title": "I Am Very Particular About Air Guitaring",
+          "description": "This week on ill-advised by Bill Nighy, Bill discusses 'over-thinking', public speaking and the best song to air guitar to.",
+          "date": "Nov 16, 2026"
+        },
+        {
+          "id": 106,
+          "title": "Don't Forget To Disco",
+          "description": "Bill answers your questions on choosing the right pair of glasses, assimilating into Japanese culture, salsa dancing and the best way to enjoy scones.",
+          "date": "Nov 9, 2026"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "show": "Steve Allen - The WHole Show",
+      "creator": "Global",
+      "cover-url": "../assets/cover/podcasts/ill-advised.png",
+      "episodes": [
+        {
+          "id": 101,
+          "title": "Procrastination At An Olympic Level",
+          "description": "ill-advised by Bill Nighy is an actual thing! Bill is here to answer your questions, from what to do when you don't recognise somebody to his thoughts on clutter.",
+          "date": "Dec 14, 2026"
+        },
+        {
+          "id": 102,
+          "title": "You're Not A Werido",
+          "description": "Bill answers your questions from how to cope with sleepless nights to where to buy the perfect shirt.",
+          "date": "Dec 7, 2026"
+        },
+        {
+          "id": 103,
+          "title": "There's Nothing Wrong with My Custard",
+          "description": "On this week's episode Bill tackles small talk, applications of marmite and how to live a happy life.",
+          "date": "Dec 1, 2026"
+        },
+        {
+          "id": 104,
+          "title": "Help! My Horse is Ignoring Me",
+          "description": "Bill is back to answer your questions from how to cook eggs to communing with your horse",
+          "date": "Nov 23, 2026"
+        },
+        {
+          "id": 105,
+          "title": "I Am Very Particular About Air Guitaring",
+          "description": "This week on ill-advised by Bill Nighy, Bill discusses 'over-thinking', public speaking and the best song to air guitar to.",
+          "date": "Nov 16, 2026"
+        },
+        {
+          "id": 106,
+          "title": "Don't Forget To Disco",
+          "description": "Bill answers your questions on choosing the right pair of glasses, assimilating into Japanese culture, salsa dancing and the best way to enjoy scones.",
+          "date": "Nov 9, 2026"
+        }
+      ]
+    }
+  ]
+}
