@@ -47,45 +47,304 @@
     },
     {
       "id": 2,
-      "show": "Steve Allen - The WHole Show",
+      "show": "Steve Allen - The Whole Show",
       "creator": "Global",
-      "cover-url": "../assets/cover/podcasts/ill-advised.png",
+      "cover-url": "../assets/cover/podcasts/steve-allen.png",
       "episodes": [
         {
           "id": 101,
-          "title": "Procrastination At An Olympic Level",
-          "description": "ill-advised by Bill Nighy is an actual thing! Bill is here to answer your questions, from what to do when you don't recognise somebody to his thoughts on clutter.",
-          "date": "Dec 14, 2026"
+          "title": "Old Lynchy!",
+          "description": "No one is safe from this man's tongue - Steve Allen takes to the airwaves on LBC every Monday to Friday morning from 4am. Hear all of Steve's show with the news & travel taken out.",
+          "date": "Nov 24, 2026"
         },
         {
           "id": 102,
-          "title": "You're Not A Werido",
-          "description": "Bill answers your questions from how to cope with sleepless nights to where to buy the perfect shirt.",
-          "date": "Dec 7, 2026"
+          "title": "Pigs in Blankets",
+          "description": "No one is safe from this man's tongue - Steve Allen takes to the airwaves on LBC every Monday to Friday morning from 4am. Hear all of Steve's show with the news & travel taken out.",
+          "date": "Nov 17, 2026"
         },
         {
           "id": 103,
-          "title": "There's Nothing Wrong with My Custard",
-          "description": "On this week's episode Bill tackles small talk, applications of marmite and how to live a happy life.",
-          "date": "Dec 1, 2026"
+          "title": "Yorkshire Pudding Lasagna",
+          "description": "No one is safe from this man's tongue - Steve Allen takes to the airwaves on LBC every Monday to Friday morning from 4am. Hear all of Steve's show with the news & travel taken out.",
+          "date": "Nov 10, 2026"
         },
         {
           "id": 104,
-          "title": "Help! My Horse is Ignoring Me",
-          "description": "Bill is back to answer your questions from how to cook eggs to communing with your horse",
-          "date": "Nov 23, 2026"
+          "title": "Cooking With Gas",
+          "description": "No one is safe from this man's tongue - Steve Allen takes to the airwaves on LBC every Monday to Friday morning from 4am. Hear all of Steve's show with the news & travel taken out.",
+          "date": "Nov 3, 2026"
         },
         {
           "id": 105,
-          "title": "I Am Very Particular About Air Guitaring",
-          "description": "This week on ill-advised by Bill Nighy, Bill discusses 'over-thinking', public speaking and the best song to air guitar to.",
-          "date": "Nov 16, 2026"
+          "title": "Go Away You Stalker",
+          "description": "No one is safe from this man's tongue - Steve Allen takes to the airwaves on LBC every Monday to Friday morning from 4am. Hear all of Steve's show with the news & travel taken out.",
+          "date": "Oct 23, 2026"
         },
         {
           "id": 106,
-          "title": "Don't Forget To Disco",
+          "title": "I Hope They Don't Put Sugar In It",
           "description": "Bill answers your questions on choosing the right pair of glasses, assimilating into Japanese culture, salsa dancing and the best way to enjoy scones.",
-          "date": "Nov 9, 2026"
+          "date": "Oct 16, 2026"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "show": "Desert Island Discs: Archive",
+      "creator": "BBC Radio 4",
+      "cover-url": "../assets/cover/podcasts/desert-island.png",
+      "episodes": [
+        {
+          "id": 101,
+          "title": "Sir David Attenborough",
+          "description": "He has seen more of the world than anyone else who has ever lived - he's visited the north and south poles and witnessed most of the life in-between - from the birds in the canopies of tropical rainforests to giant earthworms in Australia.",
+          "date": "Nov 24, 2026"
+        },
+        {
+          "id": 102,
+          "title": "Jamie Cullum",
+          "description": "His interview was recorded in front of an audience at St George's in Bristol and launched Radio 4's More Than Words Festival. Despite failing his grade four piano exam and, by his own admission, barely being able to read music, Jamie Cullum has become hugely popular. He is particularly celebrated for his live shows and in this very special recording, he performed three of his musical choices.",
+          "date": "Nov 17, 2026"
+        },
+        {
+          "id": 103,
+          "title": "Dame Judi Dench",
+          "description": "Born into a family with dramatic leanings, she followed one of her older brothers, Jeffery, to drama school. Having abandoned ideas of becoming a set designer, she made her professional debut as Ophelia at the Old Vic in 1957. An illustrious stage career followed in Franco Zeffirelli's Romeo and Juliet in 1960, in Cabaret in 1968 and as Lady Macbeth for Trevor Nunn in 1976. On TV she found huge success in sitcoms - appearing with her husband, the late Michael Williams, in A Fine Romance and with Geoffrey Palmer in As Time Goes By.",
+          "date": "Nov 10, 2026"
+        },
+        {
+          "id": 104,
+          "title": "Stephen Fry",
+          "description": "Comedian, actor, writer, director, presenter & award-ceremony host - his list of accomplishments is long, varied and impressive. His younger years were troubled and with a propensity for stealing and lying, he was expelled from two schools and imprisoned for credit card fraud. The turning point came when he knuckled down and won a scholarship to Queens' College, Cambridge, where he read English and joined the Cambridge Footlights, becoming lifelong friends with Emma Thompson and Hugh Laurie.",
+          "date": "Nov 3, 2026"
+        },
+        {
+          "id": 105,
+          "title": "Rowan Atkinson",
+          "description": "Sue Lawley's castaway this week is the comedy actor Rowan Atkinson who features in the Blackadder saga. An episode of the series was the BBC's entry for this year's Golden Rose of Montreux Television Festival.",
+          "date": "Oct 23, 2026"
+        },
+        {
+          "id": 106,
+          "title": "Jo Malone",
+          "description": "If her name automatically conjures the citrusy scents of lime, basil and mandarin or spicy notes of amber and lavender then you're doubtless one of the customers who flock into the eponymous stores to buy the products that have made her a household name.",
+          "date": "Oct 16, 2026"
+        }
+      ]
+    },{
+      "id": 4,
+      "show": "On the Road with Penguin Classics",
+      "creator": "Penguin Random House UK",
+      "cover-url": "../assets/cover/podcasts/penguine.png",
+      "episodes": [
+        {
+          "id": 101,
+          "title": "William Blake's Poetry with Philip Pullman",
+          "description": "William Blake’s poetry and prose. We visit Sir Philip at home to discuss the poet who has ‘inspired and intoxicated’ him for the last sixty years. In Philip’s book-lined sitting room we discuss Blake’s most loved works: his Songs of Innocence and of Experience, The Marriage of Heaven and Hell and Auguries of Innocence.",
+          "date": "Nov 24, 2026"
+        },
+        {
+          "id": 102,
+          "title": "Farewell, My Lovely with Dick Lochte",
+          "description": "Raymond Chandler in Santa Monica. As well as The Big Sleep and The Long Goodbye, we discuss Farewell, My Lovely, Chandler’s favourite of his own novels, as we walk the noir streets of ‘Bay City’ – or Santa Monica in Southern California – retracing Philip Marlowe's footsteps from City Hall to Santa Monica Pier, and chatting about Dick's hard-boiled and hilarious Chandler tribute, Sleeping Dog.",
+          "date": "Nov 17, 2026"
+        },
+        {
+          "id": 103,
+          "title": "We Have Always Lived in t he Castle with Ruth Franklin",
+          "description": "Shirley Jackson in North Bennington, Vermont. Award-winning biographer Ruth Franklin visits the small village of North Bennington, where Jackson lived for twenty years. We stand in the square where Jackson imagined 'The Lottery' and conjure the ghost of Merricat Blackwood as she collects her sinister groceries in Jackson’s last and greatest novel, We Have Always Lived in the Castle.",
+          "date": "Nov 10, 2026"
+        },
+        {
+          "id": 104,
+          "title": "The Prime of Miss Jean Brodie with Alan Taylor",
+          "description": "Muriel Spark in Edinburgh. The journalist Alan Taylor joins the Brodie set on a walk around Edinburgh with Henry. They discuss The Prime of Miss Jean Brodie by Muriel Spark, visiting the site of James Gillespie’s High School (Spark’s alma mater and the model for Marcia Blaine school in the novel), as well as her childhood home on Bruntsfield Place and tracing the route taken by Miss Brodie and her girls across the Meadows and through the Grassmarket, Lawnmarket and the High Street.",
+          "date": "Nov 3, 2026"
+        },
+        {
+          "id": 105,
+          "title": "Keats's Poetry with Andrew Motion",
+          "description": "John Keats in Hampstead. The poet and biographer Sir Andrew Motion, former Poet Laureate, strolls around the village of Hampstead with Henry. They discuss the short life and luscious poetry of John Keats, walking on the Heath, visiting Leigh Hunt’s house in the Vale of Health and finishing at Wentworth Place (now Keats House), where they meet its principal curator, Rob Shakespeare.",
+          "date": "Oct 23, 2026"
+        },
+        {
+          "id": 106,
+          "title": "Mrs Dalloway with Alexandra Harris",
+          "description": "Virginia Woolf in Westminster. The biographer Alexandra Harris, author of Romantic Moderns (2010), haunts the streets of Westminster with Henry. They discuss Mrs Dalloway by Virginia Woolf, tracing the course of the novel as it unfolds over a single day, visiting Bond Street, Regent’s Park and Tavistock Square. They also meet Edgar Jones, Professor in the History of Medicine and Psychiatry at King’s College London, a leading authority on shell shock.",
+          "date": "Oct 16, 2026"
+        }
+      ]
+    },{
+      "id": 5,
+      "show": "Elis James and John Robins",
+      "creator": "Significant Productions",
+      "cover-url": "../assets/cover/podcasts/elis_john",
+      "episodes": [
+        {
+          "id": 101,
+          "title": "John's Legacy, You're Welcs and Where the Laughs Live",
+          "description": "Totti. Maldini. Adams. Trollope (one for you Ivo). All have made 600+ appearances for one club. Well today marks 600 appearances for BBC Sounds FC*. And a milestone ep is one for milestone questions.",
+          "date": "Nov 24, 2026"
+        },
+        {
+          "id": 102,
+          "title": "Gorthin, Linguistic Moss and a Punk Song About Disraeli",
+          "description": "Imagine you’re in a shed in the woods. You’re relaxed, you’re listening to the rain. There’s no wifi. Then imagine it has spiders and weapons in it. Welcome to what keeps John up at night; his big shed weapons problem.",
+          "date": "Nov 17, 2026"
+        },
+        {
+          "id": 103,
+          "title": "The Doube Doube, Wall to Wall Class and Welcome to the Winners Enclosure",
+          "description": "It’s agreed early doors that Ruth Husko is better than quiche. And where do we go from there? Thankfully we don’t peak there because Elis has a frankly massive anecdote. He’s Bill Shankley. It’s huge.",
+          "date": "Nov 10, 2026"
+        },
+        {
+          "id": 104,
+          "title": "James Acaster, Dancing Dean and Toast on Cheese Productions",
+          "description": "You find Significant Towers in a celebratory mood, as we mark two wins at the audio equivalent of the Nations League. There’s a brief discussion about where the trophies will be kept, but deep down we all know the answer…",
+          "date": "Nov 3, 2026"
+        },
+        {
+          "id": 105,
+          "title": "Clogmania, Dead Science and the Manchester Airport Prom",
+          "description": "Dave doesn’t need the boys anymore. He’s outgrown them. He even wears his own merch. What if he gets booked for QI? However, even more significant is that we hear all about his prom night.",
+          "date": "Oct 23, 2026"
+        },
+        {
+          "id": 106,
+          "title": "1000g of Ninsay, Mike Anchester and 40 Beans for a Head Doily",
+          "description": "After years of speculation we’ve finally found it; the crucial difference between Elis and John, and how they see the world. And surprisingly it comes down to one thing: stress around keys. Who knew the answer lay in such a humble item.",
+          "date": "Oct 16, 2026"
+        }
+      ]
+    },{
+      "id": 6,
+      "show": "This Cultural Life",
+      "creator": "BBC Radio 4",
+      "cover-url": "../assets/cover/podcasts/cultural-life.png",
+      "episodes": [
+        {
+          "id": 101,
+          "title": "Gillian Anderson",
+          "description": "Gillian Anderson’s breakthrough television role in the sci-fi series The X Files made her a global star in 1993, and she played cool-headed Agent Dana Scully for nearly a decade. She also starred in period dramas, including an acclaimed film adaptation of Edith Wharton’s novel The House Of Mirth and, on television, in Bleak House, Great Expectations and War and Peace. Her theatre credits include A Doll’s House, A Streetcar Named Desire and All About Eve, all of which saw her nominated for Olivier Awards.",
+          "date": "Nov 24, 2026"
+        },
+        {
+          "id": 102,
+          "title": "Sheku Kanneh-Mason",
+          "description": "Cellist Sheku Kanneh-Mason was born in Nottingham in 1999 into a big musical family. He and his six siblings all grew up learning classical instruments, and appeared on Britain’s Got Talent in 2015. Sheku first made his mark as a solo performer the following year when he won the BBC Young Musician Of The Year competition. ",
+          "date": "Nov 17, 2026"
+        },
+        {
+          "id": 103,
+          "title": "Liliane Lijn",
+          "description": "Pioneering artist Liliane Lijn talks to John Wilson about her formative cultural influences. A leading figure in the development of kinetic sculptures in the 1960s, she is renowned for her use of light and movement, creating sculptures and installations that draw inspiration from quantum physics and astronomy. ",
+          "date": "Nov 10, 2026"
+        },
+        {
+          "id": 104,
+          "title": "Joel Meyerowitz",
+          "description": "American photographer Joel Meyerowitz talks to John Wilson about his cultural influences and formative experiences. A pioneer of the artform, he first began capturing life on the streets of his native New York in the early 1960s, and helped to establish colour photography as a fine-art medium. After travelling throughout Europe he made his name with a groundbreaking show at the Museum of Modern Art in 1968.",
+          "date": "Nov 3, 2026"
+        },
+        {
+          "id": 105,
+          "title": "Ray Winstone",
+          "description": "Actor Ray Winstone talks to John Wilson about his formative cultural influences and inspirations. A schoolboy boxing champion, he built a reputation playing tough, working class characters after being cast in the borstal drama Scum at the age of 17.",
+          "date": "Oct 23, 2026"
+        },
+        {
+          "id": 106,
+          "title": "Nicholas Hytner",
+          "description": "Theatre and film director Sir Nicholas Hytner talks to John Wilson about his formative cultural influences. Over a career spanning four decades, he has directed Shakespeare, contemporary drama and musicals, including Miss Saigon which ran for over a decade in London and on Broadway. He served as artistic director of the National Theatre for 12 years, overseeing more massive box office hits including The Curious Incident Of The Dog In The Night Time and War Horse. ",
+          "date": "Oct 16, 2026"
+        }
+      ]
+    },{
+      "id": 7,
+      "show": "No Such Thing As a Fish",
+      "creator": "No Such Thing As a Fish",
+      "cover-url": "../assets/cover/podcasts/no-such-thing.png",
+      "episodes": [
+        {
+          "id": 101,
+          "title": "No Such Thing As a Jungle on the ISS",
+          "description": "Dice rolling, the FBI and Wikipedia are among the subjects discussed by Dan, James, Anna and Andy this week.",
+          "date": "Nov 24, 2026"
+        },
+        {
+          "id": 102,
+          "title": "No Such Thing As a Naughty Swimming Train",
+          "description": "The Big Fish version of the show! Slow subways, litter louts and dik-diks are among the subjects discussed by Dan, James, Anna and Andy this week.",
+          "date": "Nov 17, 2026"
+        },
+        {
+          "id": 103,
+          "title": "No Such Thing As Mummery Mia",
+          "description": "Isy Suttie joins James, Anna and Andy to discuss mumming, mapping and mausoleums.",
+          "date": "Nov 10, 2026"
+        },
+        {
+          "id": 104,
+          "title": "No Such Thing As an Oat Milk Newspaper",
+          "description": "The Big Fish version of the show! Maddie Moate joins Dan, James and Anna to discuss digital faeces, television forensics and radiopharmaceuticals.",
+          "date": "Nov 3, 2026"
+        },
+        {
+          "id": 105,
+          "title": "No Such Thing As a Necklace On a Melon",
+          "description": "Dan, James, Anna and Andy discuss shopping, sneezing and Skiantos.",
+          "date": "Oct 23, 2026"
+        },
+        {
+          "id": 106,
+          "title": "No Such Thing As the Otters Circling",
+          "description": "The Big Fish version of the show! Dan, James, Anna and Andy discuss cows, crisps, spots, stripes and a very specific skunk.",
+          "date": "Oct 16, 2026"
+        }
+      ]
+    },{
+      "id": 8,
+      "show": "Just One Thing with Michael Mosley",
+      "creator": "BBC Radio 4",
+      "cover-url": "../assets/cover/podcasts/no-such-thing.png",
+      "episodes": [
+        {
+          "id": 101,
+          "title": "Eat Slowly",
+          "description": "In our bustling modern lives, it can be all too easy to wolf down our meals on the go, and never take the time to enjoy them properly. In this episode, Michael Mosley finds out how simply slowing down the speed at which you eat can help you feel full for longer, snack less, and improve your digestion.",
+          "date": "Nov 24, 2026"
+        },
+        {
+          "id": 102,
+          "title": "Yoga",
+          "description": "Although yoga is thought to have been practised for over 5,000 years, its myriad benefits for our health and wellbeing are still being uncovered. ",
+          "date": "Nov 17, 2026"
+        },
+        {
+          "id": 103,
+          "title": "Read a Poem",
+          "description": "Reading poetry can reduce stress and help give you words to express the things you're feeling. And reading a poem out loud has been shown to be a surprisingly simple way to activate your relaxation response and bring about a sense of calm.",
+          "date": "Nov 10, 2026"
+        },
+        {
+          "id": 104,
+          "title": "Nordic Walking",
+          "description": "We all know that walking is hugely beneficial for our health and wellbeing, but we can get even fitter, and use nearly twice as many muscles, by introducing some poles and a simple technique. Join Michael Mosley as he delves into the science of Nordic walking to find out how it can enhance our walks by burning more calories and helping to ease back pain. ",
+          "date": "Nov 3, 2026"
+        },
+        {
+          "id": 105,
+          "title": "Play an Instrument",
+          "description": "Humans have been making music for thousands of years, but for Michael Mosley and our volunteer Matthew, the musical journey is only just beginning. Playing a musical instrument has been shown to strengthen your memory and lift your mood. It can even reduce chronic inflammation. ",
+          "date": "Oct 23, 2026"
+        },
+        {
+          "id": 106,
+          "title": "Get Gardening",
+          "description": "Michael dons some gardening gloves and gets grubby. It’s no surprise that digging, hoeing and heaving bags of soil around is great for our physical fitness. But Michael learns how gardening can also impact our microbiome from Dr Hannah Holscher at the University of Illinois Urbana-Champaign. ",
+          "date": "Oct 16, 2026"
         }
       ]
     }
