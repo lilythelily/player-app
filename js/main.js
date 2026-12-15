@@ -48,6 +48,7 @@ function hideToast() {
 playlistBtn.addEventListener("click", openModal);
 closePlaylistBtn.addEventListener("click", closeModal);
 
+
     // --- append to list ---
 
     function renderPlaylists() {
@@ -62,25 +63,18 @@ closePlaylistBtn.addEventListener("click", closeModal);
                      </div>
                    </div>
                  `;
-          libraryContainer.append(newPlaylistCard);
+            libraryContainer.append(newPlaylistCard);
+            
+    const tagWrapper = document.querySelector(".tag-wrapper");
+    const newTag = document.createElement("div");
+    newTag.innerHTML = `
+    <div class="category-tag">${title}</div>
+    `;
+            tagWrapper.append(newTag);
+
         });
    }
     
-  //   libraryContainer.innerHTML = "";
-
-//   storedPlayLists.forEach((title) => {
-//     const playlistCard = document.createElement("div");
-//     playlistCard.innerHTML = `
-//         <div class="library__card-wrapper">
-//             <div class="library__card-img library__card-img-new"></div>
-//             <div class="library__title-details">
-//               <p class="library__card-title">${title}</p>
-//               <p class="library__card-details">56 songs</p>
-//             </div>
-//           </div>
-//         `;
-//     libraryContainer.append(playlistCard);
-//   });
 
 let items = JSON.parse(localStorage.getItem('listTitle')) || [];
 renderPlaylists();
@@ -109,16 +103,5 @@ playlistModal.addEventListener("submit", (e) => {
 });
 
 // --- 📌load ---
-// document.addEventListener("DOMContentLoaded", loadPlaylists);
+document.addEventListener("DOMContentLoaded", renderPlaylists);
 
-// --- add to left panel ---
-
-// newPlaylistCard.innerHTML = `
-// <div class="library__card-wrapper">
-//             <div class="library__card-img library__card-img-new"></div>
-//             <div class="library__title-details">
-//               <p class="library__card-title">${newTitle}</p>
-//               <p class="library__card-details">56 songs</p>
-//             </div>
-//           </div>
-// `;
