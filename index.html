@@ -33,8 +33,6 @@
     <!-- ---toast--- -->
     
     <div class="toast hide">
-      <!-- <button type="button" class="close-btn" aria-label="Close button"></button> -->
-
       <div class="logo-motion">
 
 <svg id="logo-modal" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 51.08 88.63">
@@ -94,6 +92,25 @@
     <button type="submit" class="submit-btn" aria-label="Create a playlist">Add</button>
   </form>
 
+  <!-- --- search track for new playlist --- -->
+
+  <form class="new-playlist-modal search-track-modal hide">
+      <button type="button" class="close-btn"  aria-label="Close button"></button>
+      <div class="new-playlist__img-title">
+      <div class="library__card-img library__card-img-feed"></div>
+      <p class="new-playlist__p">Discover New Track!</p></div>
+<div class="search-box">
+          <input
+            type="search"
+            name="search"
+            id="track-search-box"
+            placeholder="Search..."
+           
+          />
+        </div>
+       
+  </form>
+
     <main>
       <!-- --- left-side library section --- -->
 
@@ -114,7 +131,7 @@
             <div class="library__card-img"></div>
             <div class="library__title-details">
               <p class="library__card-title">Liked Songs</p>
-              <p class="library__card-details">56 songs</p>
+              <p class="library__card-details" id="total01">14 tracks</p>
             </div>
           </div>
 
@@ -123,7 +140,7 @@
             <div class="library__card-img library__card-img-podcast"></div>
             <div class="library__title-details">
               <p class="library__card-title">Podcasts</p>
-              <p class="library__card-details">21 shows</p>
+              <p class="library__card-details" id="total02">8 shows</p>
             </div>
           </div>
 
@@ -133,16 +150,16 @@
             <div class="library__card-img library__card-img-artists"></div>
             <div class="library__title-details">
               <p class="library__card-title">J-Pop</p>
-              <p class="library__card-details">32 songs</p>
+              <p class="library__card-details" id="total03">12 tracks</p>
             </div>
           </div>
 
-                            <!-- --- card05 --- -->
+                            <!-- --- card04 --- -->
           <div class="library__card-wrapper">
             <div class="library__card-img library__card-img-classical"></div>
             <div class="library__title-details">
               <p class="library__card-title">Classical</p>
-              <p class="library__card-details">36 pieces</p>
+              <p class="library__card-details" id="total04">36 pieces</p>
             </div>
           </div>
         </div>
@@ -151,64 +168,10 @@
       <!-- --- episode list section --- -->
 
       <section class="list-section">
+       <!-- --- dynamically populate data --- -->
         <div class="list__title-panel">
-          <div class="list__title-wrapper">
-            <div class="list__title-img"></div>
-            <div class="list__title-text">
-              <p class="list__category">Podcast</p>
-              <h1 class="list__title">ill-advised by Bill Nighy</h1>
-              <p class="list__author">EYEPOD STUDIO</p>
-            </div>
-          </div>
-          <div class="remove"></div>
         </div>
-
-        <div class="list__item-container">
-          <!-- --- item 01 --- -->
-          <div class="list__item">
-            <div class="list__item-info-wrapper">
-              <div class="list__item-img-title">
-                <div class="list__item-img"></div>
-                <p class="list__item-title">
-                  Procrastination At An Olympic Level
-                </p>
-              </div>
-              <div class="list__item-text-wrapper">
-                <p class="list__item-desc">
-                  ill-advised by Bill Nighy is an actual thing!
-                </p>
-                <div class="icon-date">
-                  <div class="list__item-calendar"></div>
-                  <p class="list__item-date">Oct 9, 2026</p>
-                </div>
-              </div>
-            </div>
-            <button type="button" class="play-btn" aria-label="Play"></button>
-          </div>
-
-          <!-- --- item 02 --- -->
-          <div class="list__item">
-            <div class="list__item-info-wrapper">
-              <div class="list__item-img-title">
-                <div class="list__item-img"></div>
-                <p class="list__item-title">
-                  There's Nothing Wrong with My Custard
-                </p>
-              </div>
-              <div class="list__item-text-wrapper">
-                <p class="list__item-desc">
-                  On this week's episode, Bill tackles small talk, applications
-                  of marmite.
-                </p>
-                <div class="icon-date">
-                  <div class="list__item-calendar"></div>
-                  <p class="list__item-date">Oct 1, 2026</p>
-                </div>
-              </div>
-            </div>
-            <button type="button" class="play-btn" aria-label="Play"></button>
-          </div>
-        </div>
+        <div class="list__item-container"></div>
       </section>
 
       <!-- --- playback control panel --- -->
@@ -257,6 +220,9 @@
         </div>
       </section>
     </main>
+ 
     <script type="module" src="./js/main.js"></script>
+    <script type="module" src="./js/fetch.js"></script>
+    <script type="module" src="./js/tracks.js"></script>
   </body>
 </html>

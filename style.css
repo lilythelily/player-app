@@ -49,7 +49,7 @@ body {
   padding: 40px 80px;
   font-weight: var(--fw400);
   position: relative;
-  overflow: hidden;
+  overflow-x: hidden;
 }
 
 h1 {
@@ -70,16 +70,16 @@ button:focus-visible {
 }
 
 .top-logo {
-  width: 24px;
-  height: 24px;
-  background-image: url("./assets/logo-white.svg");
+  width: 80px;
+  height: 40px;
+  background-image: url("./assets/full-logo.svg");
   background-repeat: no-repeat;
   background-position: center;
   transition: transform 0.4s ease;
 }
 
 .top-logo:hover {
-  transform: rotate(25deg);
+  transform: translateY(-6px);
 }
 
 .home {
@@ -141,6 +141,17 @@ input:focus::placeholder {
   color: var(--light-gray);
 }
 
+input#track-search-box{
+   border: none;
+  height: 48px;
+  width:100%;
+  max-width: 80vw;
+  border-radius: var(--radius24);
+  padding: 0 16px 0 40px;
+  font-family: var(--primary-ff);
+  color: var(--white);
+}
+
 .btn-search {
   display: flex;
   align-items: center;
@@ -180,8 +191,8 @@ main {
 
 .overlay {
   position: fixed;
-  background-color: rgba(43, 43, 43, 0.7);
-  backdrop-filter: blur(4px);
+  background-color: rgba(43, 43, 43, 0.2);
+  backdrop-filter: blur(2px);
   height: 100%;
   width: 100vw;
   top: 0;
@@ -430,18 +441,21 @@ h2 {
   border: 1px solid var(--purple-0);
   cursor: pointer;
   color: var(--purple-1);
+  text-wrap: nowrap;
 }
 
 .category-tag:hover {
-  background-color: var(--navy-08);
-}
+  background-color: var(--purple);
+ }
 
 .tag-wrapper {
   display: flex;
   align-items: center;
+  justify-content: flex-start;
   gap: 8px;
-  flex-wrap: wrap;
   margin: 16px 0;
+  padding-bottom: 8px;
+  overflow-x: auto;
 }
 
 .library__card-img {
@@ -497,6 +511,7 @@ h2 {
   border: 1px solid var(--purple-1);
 }
 
+
 .library__card-img-podcast {
   background: url("./assets/icons/podcast.svg"), var(--pink-gradient);
   background-repeat: no-repeat;
@@ -535,6 +550,7 @@ h2 {
 
 /* --- right section --- */
 
+
 .list__title-img {
   width: 80px;
   height: 80px;
@@ -547,11 +563,35 @@ h2 {
 }
 
 .list__title-img-liked {
-  background-image: url("./assets/cover/liked-songs/sara_bareilles.png");
+width: 80px;
+height: 80px;
+  background: url("./assets/icons/fav.svg"), var(--pink-gradient);
   background-repeat: no-repeat;
   background-position: center;
-  background-size: contain;
+  border-radius: var(--radius8);
+  box-shadow: var(--square-innerlight);
 }
+
+.list__title-img-jp {
+width: 80px;
+height: 80px;
+  background: url("./assets/icons/artist.svg"), var(--pink-gradient);
+  background-repeat: no-repeat;
+  background-position: center;
+  border-radius: var(--radius8);
+  box-shadow: var(--square-innerlight);
+}
+
+.list__title-img-classical {
+width: 80px;
+height: 80px;
+  background: url("./assets/icons/classical.svg"), var(--pink-gradient);
+  background-repeat: no-repeat;
+  background-position: center;
+  border-radius: var(--radius8);
+  box-shadow: var(--square-innerlight);
+}
+
 
 .list__category {
   font-size: 12px;
@@ -584,13 +624,41 @@ h2 {
   background: linear-gradient(12deg, var(--navy-09), var(--purple));
   padding: 32px 16px;
   box-shadow: var(--purple-innerlight);
+  width: 100%;
+
 }
+
+.list__title-img-text{
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+}
+
+/* .list__title-panel-liked {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border-radius: 24px 24px 0 0;
+  background: linear-gradient(12deg, var(--navy-09), var(--purple));
+  padding: 32px 16px;
+  box-shadow: var(--purple-innerlight);
+} */
 
 .list__title-wrapper {
   display: flex;
-  align-items: flex-end;
-  gap: 10px;
+  align-items:center;
+  justify-content: space-between;
+  gap: 16px;
+width:100%;
 }
+
+/* .list__title-wrapper-liked{
+  gap: 40px;
+  align-items: center;
+  justify-content: space-between;
+width: 100%;
+} */
 
 .remove {
   width: 24px;
@@ -660,6 +728,7 @@ h2 {
 
 .list__item-desc {
   color: var(--mid-gray);
+  max-width: 90%;
 }
 
 .list__item-date {
@@ -700,8 +769,8 @@ h2 {
 }
 
 .play-btn {
-  width: 40px;
-  height: 40px;
+  min-width: 40px;
+  min-height: 40px;
   background: url("./assets/icons/play.svg"), var(--white);
   background-size: 40%;
   background-repeat: no-repeat;
@@ -769,13 +838,26 @@ h2 {
   padding: 10px 0 24px 0;
   background-color: var(--navy-08);
   border-radius: 0 0 24px 24px;
+    max-height: 50vh;
+  height: 100%;
+  overflow-y: scroll;
 }
+
+/* .list__item-container-liked {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 0 24px 0;
+  background-color: var(--navy-08);
+  border-radius: 0 0 24px 24px;
+} */
+
 
 .list-section {
   display: flex;
   flex-direction: column;
   border: 0.5px solid var(--navy-07);
   border-radius: var(--radius24);
+
 }
 
 /* --- play control panel --- */
