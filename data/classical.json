@@ -1,0 +1,60 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "title": "Cello Concerto in E Minor",
+      "composer": "Edward Elgar",
+      "artist": "Jacqueline du Pré",
+      "coverUrl": "../assets/cover/classical/jacqueline-du-pre.png"
+    },
+    {
+      "id": 2,
+      "title": "English Suites",
+      "composer": "J.S. Bach",
+      "artist": "Glenn Gould",
+      "coverUrl": "../assets/cover/classical/english-suites.png"
+    },
+    {
+      "id": 3,
+      "title": "Piano Sonata No.8 in C Minor",
+      "composer": "Ludwig van Beethoven",
+      "artist": "Daniel Barenboim",
+      "coverUrl": "../assets/cover/classical/pathetique.png"
+    },
+    {
+      "id": 4,
+      "title": "Cello Suites",
+      "composer": "J.S. Bach",
+      "artist": "Yo-Yo Ma",
+      "coverUrl": "../assets/cover/classical/yo-yo-ma.png"
+    },
+    {
+      "id": 5,
+      "title": "Canon",
+      "composer": "Johann Pachelbel",
+      "artist": "Kanon Orchestre de Chambre",
+      "coverUrl": "../assets/cover/classical/canon.png"
+    },
+    {
+      "id": 6,
+      "title": "Piano Concerto No.2 in C Minor",
+      "composer": "Sergei Rachmaninoff",
+      "artist": "Arthur Rubinstein",
+      "coverUrl": "../assets/cover/classical/rachmaninov.png"
+    },
+    {
+      "id": 7,
+      "title": "Cello Concerto in E Minor",
+      "composer": "Edward Elgar",
+      "artist": "Sheku Kanneh-Mason",
+      "coverUrl": "../assets/cover/classical/sheku.png"
+    },
+    {
+      "id": 8,
+      "title": "Vocalise",
+      "composer": "Sergei Rachmaninoff",
+      "artist": "Daniil Trifonov",
+      "coverUrl": "../assets/cover/classical/vocalise.png"
+    }
+  ]
+}

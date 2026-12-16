@@ -6,98 +6,98 @@
       "title": "She Used To Be Mine",
       "artist": "Sara Bareilles",
       "duration": "4:11",
-      "cover-url": "../assets/cover/liked-songs/sara_bareilles.png"
+      "coverUrl": "../assets/cover/liked-songs/sara_bareilles.png"
     },
     {
         "id":2,
       "title": "Whatever",
       "artist": "Oasis",
       "duration": "4:18",
-      "cover-url": "../assets/cover/liked-songs/whatever.png"
+      "coverUrl": "../assets/cover/liked-songs/whatever.png"
     },
     {
         "id":3,
       "title": "Just Say I'm Sorry",
       "artist": "P!nk",
       "duration": "3:33",
-      "cover-url": "../assets/cover/liked-songs/just-say-im-sorry.png"
+      "coverUrl": "../assets/cover/liked-songs/just-say-im-sorry.png"
     },
     {
         "id":4,
       "title": "I Wish I Knew How It Would Feel To Be Free",
       "artist": "Nina Simone",
       "duration": "3:08",
-      "cover-url": "../assets/cover/liked-songs/i-wish-i-knew.png"
+      "coverUrl": "../assets/cover/liked-songs/i-wish-i-knew.png"
     },
     {
         "id":5,
       "title": "Chances Are",
       "artist": "Vonda Shepard",
       "duration": "3:44",
-      "cover-url": "../assets/cover/liked-songs/chances-are.png"
+      "coverUrl": "../assets/cover/liked-songs/chances-are.png"
     },
     {
         "id":6,
       "title": "When I Was Your Man",
       "artist": "Bruno Mars",
       "duration": "3:33",
-      "cover-url": "../assets/cover/liked-songs/when-i-was-your-man.png"
+      "coverUrl": "../assets/cover/liked-songs/when-i-was-your-man.png"
     },
     {
         "id":7,
       "title": "Don't Stop Me Now",
       "artist": "Queen",
       "duration": "3:29",
-      "cover-url": "../assets/cover/liked-songs/dont-sto-me-now.png"
+      "coverUrl": "../assets/cover/liked-songs/dont-sto-me-now.png"
     },
     {
         "id":8,
       "title": "Desperado",
       "artist": "Eagles",
       "duration": "3:33",
-      "cover-url": "../assets/cover/liked-songs/desperado.png"
+      "coverUrl": "../assets/cover/liked-songs/desperado.png"
     },
     {
         "id":9,
       "title": "Stand By Me",
       "artist": "Oasis",
       "duration": "5:56",
-      "cover-url": "../assets/cover/liked-songs/stand-by-me.png"
+      "coverUrl": "../assets/cover/liked-songs/stand-by-me.png"
     },
     {
         "id":10,
       "title": "I'm Kissing You",
       "artist": "Des'ree",
       "duration": "4:53",
-      "cover-url": "../assets/cover/liked-songs/im-kissing-you.png"
+      "coverUrl": "../assets/cover/liked-songs/im-kissing-you.png"
     },
     {
         "id":11,
       "title": "Always Remember Us This Way",
       "artist": "Lady Gaga",
       "duration": "3:30",
-      "cover-url": "../assets/cover/liked-songs/always-remember-us.png"
+      "coverUrl": "../assets/cover/liked-songs/always-remember-us.png"
     },
     {
         "id":12,
       "title": "The Reason",
       "artist": "Hoobastank",
       "duration": "3:52",
-      "cover-url": "../assets/cover/liked-songs/the-reason.png"
+      "coverUrl": "../assets/cover/liked-songs/the-reason.png"
     },
     {
         "id":13,
       "title": "Wonderful Tonight",
       "artist": "Eric Clapton",
       "duration": "6:40",
-      "cover-url": "../assets/cover/liked-songs/wonderful-tonight.png"
+      "coverUrl": "../assets/cover/liked-songs/wonderful-tonight.png"
     },
     {
         "id":14,
       "title": "F**kin' Perfect",
       "artist": "P!nk",
       "duration": "3:33",
-      "cover-url": "../assets/cover/liked-songs/f--kin-perfect.png"
+      "coverUrl": "../assets/cover/liked-songs/f--kin-perfect.png"
     }
   ]
 }

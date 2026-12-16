@@ -1,4 +1,3 @@
-
 {
   "data": [
     {
@@ -93,7 +92,7 @@
       "id": 3,
       "show": "Desert Island Discs: Archive",
       "creator": "BBC Radio 4",
-      "cover-url": "../assets/cover/podcasts/desert-island.png",
+      "cover-url": "../assets/cover/podcasts/desert-island-archive.png",
       "episodes": [
         {
           "id": 101,
@@ -132,7 +131,8 @@
           "date": "Oct 16, 2026"
         }
       ]
-    },{
+    },
+    {
       "id": 4,
       "show": "On the Road with Penguin Classics",
       "creator": "Penguin Random House UK",
@@ -175,11 +175,12 @@
           "date": "Oct 16, 2026"
         }
       ]
-    },{
+    },
+    {
       "id": 5,
       "show": "Elis James and John Robins",
       "creator": "Significant Productions",
-      "cover-url": "../assets/cover/podcasts/elis_john",
+      "cover-url": "../assets/cover/podcasts/elis_john.png",
       "episodes": [
         {
           "id": 101,
@@ -218,7 +219,8 @@
           "date": "Oct 16, 2026"
         }
       ]
-    },{
+    },
+    {
       "id": 6,
       "show": "This Cultural Life",
       "creator": "BBC Radio 4",
@@ -261,7 +263,8 @@
           "date": "Oct 16, 2026"
         }
       ]
-    },{
+    },
+    {
       "id": 7,
       "show": "No Such Thing As a Fish",
       "creator": "No Such Thing As a Fish",
@@ -304,11 +307,12 @@
           "date": "Oct 16, 2026"
         }
       ]
-    },{
+    },
+    {
       "id": 8,
       "show": "Just One Thing with Michael Mosley",
       "creator": "BBC Radio 4",
-      "cover-url": "../assets/cover/podcasts/no-such-thing.png",
+      "cover-url": "../assets/cover/podcasts/just-one-thing.png",
       "episodes": [
         {
           "id": 101,
