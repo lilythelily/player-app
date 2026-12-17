@@ -63,6 +63,45 @@ export async function fetchJson() {
           `;
 
         episodeContainer.append(newEpisode);
+
+        // --- play button control ---
+        const smallPlayBtns = document.querySelectorAll(".play-btn");
+        const audio = document.querySelector("audio");
+        let playingSmall = false;
+
+        smallPlayBtns.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            audio.src="../assets/clip/podcast.mp3"
+            if (playingSmall == false) {
+              btn.classList.add("pause-btn");
+              audio.play();
+              playingSmall = true;
+            } else {
+              btn.classList.remove("pause-btn");
+              audio.pause();
+              playingSmall = false;
+            }
+          });
+        });
+
+        // ---  click track & update playback section ---
+
+        const playbackContainer = document.querySelector(".playback__info");
+
+        newEpisode.addEventListener("click", () => {
+          playbackContainer.innerHTML = `
+        <div class="list__item-img playback__img" style="background-image: url('${json.data[0].coverUrl}')"></div>
+          <div class="playback__text-wrapper">
+            <p class="playback__episode">${episode.title}</p>
+            <p class="playback__title">${episode.date}</p>
+          </div>
+          <button
+            type="button"
+            class="add-to-fav"
+            aria-label="Add to favorite"
+          ></button>
+        `;
+        });
       });
     };
   } catch (error) {

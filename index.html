@@ -105,7 +105,6 @@
             name="search"
             id="track-search-box"
             placeholder="Search..."
-           
           />
         </div>
        
@@ -117,7 +116,9 @@
       <aside class="library">
         <div class="h2-btn">
         <h2>Library</h2>
-        <button type="button" class="add-to-fav add-to-library" id="create-library-btn" aria-label="Add to library"></button></div>
+        <div class="library__btn-wrapper">
+        <button type="button" class="refresh-btn" aria-label="Reset the tag selection"></button>
+        <button type="button" class="add-to-fav add-to-library" id="create-library-btn" aria-label="Add to library"></button></div></div>
         <div class="tag-wrapper">
           <div class="category-tag">Liked Songs</div>
           <div class="category-tag">Podcasts</div>
@@ -139,8 +140,8 @@
           <div class="library__card-wrapper">
             <div class="library__card-img library__card-img-podcast"></div>
             <div class="library__title-details">
-              <p class="library__card-title">Podcasts</p>
-              <p class="library__card-details" id="total02">8 shows</p>
+              <p class="library__card-title">Podcast</p>
+              <p class="library__card-details" id="total02">8 episodes</p>
             </div>
           </div>
 
@@ -190,8 +191,9 @@
           ></button>
         </div>
 
-        <div class="playback__btns-progress">
-          <div class="playback__btns">
+        <audio class="audio-bar" id="audio1" src="./assets/clip/instrumental.mp3" controls></audio>
+        <!-- <div class="playback__btns-progress"> -->
+          <!-- <div class="playback__btns">
             <button
               type="button"
               class="previous"
@@ -217,12 +219,13 @@
           <div class="playback__bar playback__volume-bar">
             <div class="current-progress playback__current-volume"></div>
           </div>
-        </div>
+        </div> -->
       </section>
+
+      <!-- <audio id="audio1" src="./assets/clip/instrumental.mp3" controls></audio> -->
     </main>
  
     <script type="module" src="./js/main.js"></script>
-    <script type="module" src="./js/fetch.js"></script>
-    <script type="module" src="./js/tracks.js"></script>
+
   </body>
 </html>

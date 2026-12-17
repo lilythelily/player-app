@@ -4,6 +4,10 @@ import { fetchTracks } from "./liked.js";
 import { fetchJPop } from "./j-pop.js";
 import { fetchClassical } from "./classical.js";
 import { emptyContainer } from "./empty.js";
+import { fetchPodcastLibrary } from "./podcast-library.js";
+import { fetchLikedLibrary } from "./liked-songs-library.js";
+import { fetchJpopLibrary } from "./jpop-library.js";
+import { fetchClassicalLibrary } from "./classical-library.js";
 
 // ---create a new playlist ---
 
@@ -95,8 +99,6 @@ playlistModal.addEventListener("submit", (e) => {
   localStorage.setItem("listTitle", JSON.stringify(items));
   renderPlaylists();
 
-  
-
   // --- modal display control ---
   closeModal();
   showToast();
@@ -156,6 +158,7 @@ libraryCards.forEach((card, index) => {
     } else if (index === 3) {
       fetchClassical();
     } else {
+      emptyContainer();
       openSearchModal();
     }
   });
@@ -163,3 +166,79 @@ libraryCards.forEach((card, index) => {
 
 document.addEventListener('DOMContentLoaded', fetchTracks);
 
+
+// --- left side tag click control ---
+
+const categoryTags = document.querySelectorAll('.category-tag');
+const refreshBtn = document.querySelector(".refresh-btn");
+
+categoryTags.forEach((tag, index) => {
+  tag.addEventListener('click', () => {
+    if (index === 0) {
+      fetchLikedLibrary();
+    }
+    else if (index === 1) {
+      fetchPodcastLibrary();
+    } else if (index === 2) {
+      fetchJpopLibrary();
+    } else if (index === 3) {
+      fetchClassicalLibrary();
+    }
+  })
+})
+
+function refreshLibrary() {
+  libraryContainer.innerHTML = `
+           <!-- --- card01 --- -->
+          <div class="library__card-wrapper">
+            <div class="library__card-img"></div>
+            <div class="library__title-details">
+              <p class="library__card-title">Liked Songs</p>
+              <p class="library__card-details" id="total01">14 tracks</p>
+            </div>
+          </div>
+
+          <!-- --- card02 --- -->
+          <div class="library__card-wrapper">
+            <div class="library__card-img library__card-img-podcast"></div>
+            <div class="library__title-details">
+              <p class="library__card-title">Podcast</p>
+              <p class="library__card-details" id="total02">8 episodes</p>
+            </div>
+          </div>
+
+                    <!-- --- card03 --- -->
+          <div class="library__card-wrapper">
+            <div class="library__card-img library__card-img-artists"></div>
+            <div class="library__title-details">
+              <p class="library__card-title">J-Pop</p>
+              <p class="library__card-details" id="total03">12 tracks</p>
+            </div>
+          </div>
+
+                            <!-- --- card04 --- -->
+          <div class="library__card-wrapper">
+            <div class="library__card-img library__card-img-classical"></div>
+            <div class="library__title-details">
+              <p class="library__card-title">Classical</p>
+              <p class="library__card-details" id="total04">36 pieces</p>
+            </div>
+          </div>
+  `;
+}
+
+refreshBtn.addEventListener('click', refreshLibrary);
+
+      // --- audio playback ---
+
+// const audio1 = document.querySelector('#audio1');
+//       const playAllBtns = document.querySelectorAll(".play-all-btn");
+//       const playTrackBtn = document.querySelector(".play-btn-small");
+//       const playbackBtn = document.querySelector(".playback__play-btn");
+
+
+// playbackBtn.addEventListener('click', () => {
+//   audio1.play();
+// })
+
+  
