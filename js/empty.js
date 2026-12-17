@@ -1,5 +1,5 @@
 
-// --- fetch local json data for tracks---
+// --- empty track panel---
 
 export async function emptyContainer() {
   
@@ -19,7 +19,7 @@ export async function emptyContainer() {
               <h1 class="list__title">Classical</h1>
               <p class="list__author">0 track</p>
               </div></div>
-              <button type="button" class="play-btn play-all-btn" aria-label="Play All"></button>
+              <button type="button" class="play-all-btn" aria-label="Play All"></button>
     `;
   
       const newTrack = document.createElement("div");
