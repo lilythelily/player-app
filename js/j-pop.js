@@ -1,4 +1,3 @@
-
 // --- fetch local json data for jpop tracks---
 
 export async function fetchJPop() {
@@ -67,9 +66,7 @@ export async function fetchJPop() {
               <div class="list__item-img-title">
                 <div class="list__item-img list__item-img-song" style="background-image: url('${track.coverUrl}')"></div>
                 <div class="list__item-title-artist">
-                <p class="list__item-title">
-                  ${track.title}
-                </p>
+                <p class="list__item-title">${track.title}</p>
                 <p class="list__item-artist">${track.artist}</p></div>
             </div>
             <div class="list__item-btns">
@@ -101,6 +98,7 @@ export async function fetchJPop() {
         });
       });
 
+
       // ---  click track & update playback section ---
 
       const playbackContainer = document.querySelector(".playback__info");
@@ -124,7 +122,3 @@ export async function fetchJPop() {
     console.error("failed to load", error);
   }
 }
-
-// fetchJPop();
-
-

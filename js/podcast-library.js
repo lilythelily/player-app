@@ -1,3 +1,6 @@
+import { fetchPodcast } from "./podcastShows.js";
+import { renderShow } from "./podcastShows.js";
+
 // --- fetch local json data for podcast library---
 
 export async function fetchPodcastLibrary() {
@@ -17,7 +20,7 @@ export async function fetchPodcastLibrary() {
       const newList = document.createElement("div");
       newList.innerHTML = "";
       newList.innerHTML = `
-                  <div class="library__card-wrapper">
+                  <div class="library__card-wrapper" role="button" data-show-id=${list.id} >
             <div class="library__card-img library__card-img-tag" style="background-image: url('${list.coverUrl}')"></div>
             <div class="library__title-details">
               <p class="library__card-title">${list.show}</p>
@@ -28,6 +31,13 @@ export async function fetchPodcastLibrary() {
       `;
 
       libraryContainer.append(newList);
+
+      libraryContainer.addEventListener('click', (e) => {
+        const card = e.target.closest("[data-show-id]");
+        if (!card) return;
+        renderShow(card.dataset.showId);
+      });
+      fetchPodcast();
     });
   } catch (error) {
     console.error("failed to load", error);
