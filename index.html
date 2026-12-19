@@ -14,15 +14,15 @@
   <body>
     <header>
       <div class="btn-search">
-        <button type="button" class="top-logo" aria-label="Go to home"></button>
-        <div class="search-box">
+        <button type="button" class="top-logo" aria-label="Reload"></button>
+        <form class="search-box">
           <input
             type="search"
             name="search"
             id="search"
             placeholder="What shall we play?"
           />
-        </div>
+        </form>
       </div>
 
       <div class="profile-icon"></div>
@@ -49,9 +49,30 @@
 </svg>
       </div>
       <p class="new-playlist__p toast__p">Action completed!</p>
-
   </div>
 
+  <!-- --- delete toast --- -->
+ <div class="toast delete-toast hide">
+      <div class="logo-motion">
+
+<svg id="logo-modal" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 51.08 88.63">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #cabceb;
+      }
+    </style>
+  </defs>
+  <g id="layer2" data-name="Layer 1">
+    <path class="cls-1" d="M51.04,44.06c-.82-18.17-11.98-35.13-25.43-38.62L5.13.13c-1.19-.31-2.42-.05-3.38.7C.61,1.73-.03,3.23,0,4.94l.16,8.52c.05,2.73,1.75,5.21,3.96,5.78l21.03,5.46c6.04,1.57,11.15,10.9,10.72,19.58-.21,4.08-1.65,7.4-3.96,9.1-1.51,1.11-3.32,1.44-5.23.94l-10.37-2.69c-.13-.15-.34-.54-.34-1.01l-.35-18.97c-.05-2.76-1.72-5.19-3.97-5.78l-6.03-1.56c-1.2-.31-2.43-.05-3.39.7-1.15.9-1.78,2.4-1.75,4.12l.95,52.06c.05,2.72,1.76,5.21,3.97,5.78l5.89,1.53c.33.09.67.13,1,.13.86,0,1.7-.29,2.39-.83,1.15-.91,1.78-2.41,1.75-4.12l-.23-12.7,9.84,2.55c5.61,1.46,11.13.29,15.55-3.29C48,65.05,51.53,55.27,51.04,44.06Z"/>
+  </g>
+</svg>
+      </div>
+      <p class="new-playlist__p toast__p">Are you sure you want to delete this item?</p>
+      <div class="toast-btns">
+      <button type="button" class="delete-btn" aria-label="Delete item">Delete</button>
+      <button type="button" class="delete-btn cancel-btn" aria-label="Cancel">Cancel</button></div>
+  </div>
 
     <!-- --- new library modal --- -->
 
@@ -72,7 +93,7 @@
    <!-- --- add track modal --- -->
 
     <form class="new-playlist-modal add-track-modal hide">
-      <button type="button" class="close-btn"  aria-label="Close button"></button>
+      <button type="button" class="close-btn" aria-label="Close button"></button>
       <div class="new-playlist__img-title">
       <div class="library__card-img library__card-img-feed"></div>
       <p class="new-playlist__p">Add a Track</p></div>
@@ -145,7 +166,6 @@
             </div>
           </div>
 
-
                     <!-- --- card03 --- -->
           <div class="library__card-wrapper">
             <div class="library__card-img library__card-img-artists"></div>
@@ -169,10 +189,22 @@
       <!-- --- episode list section --- -->
 
       <section class="list-section">
+
+        <!-- --- search results --- -->
+         <div class="result-container hide">
+ <div class="search-results">
+         <h2 class="list__title">Search Results</h1>
+        </div>
+        <div class="search__items-container">
+           
+        </div></div>
+
+         
        <!-- --- dynamically populate data --- -->
+        <div class="data-container">
         <div class="list__title-panel">
         </div>
-        <div class="list__item-container"></div>
+        <div class="list__item-container"></div></div>
       </section>
 
       <!-- --- playback control panel --- -->
@@ -187,44 +219,17 @@
           <button
             type="button"
             class="add-to-fav"
+            id="fav-btn"
             aria-label="Add to favorite"
           ></button>
         </div>
 
         <audio class="audio-bar" id="audio1" src="./assets/clip/instrumental.mp3" controls></audio>
-        <!-- <div class="playback__btns-progress"> -->
-          <!-- <div class="playback__btns">
-            <button
-              type="button"
-              class="previous"
-              aria-label="Go to previous"
-            ></button>
-            <button
-              type="button"
-              class="play-btn playback__play-btn"
-              aria-label="Play"
-            ></button>
-            <button type="button" class="next" aria-label="Go to next"></button>
-          </div>
-          <div class="playback__progress">
-            <p class="playback__beginning">0:00</p>
-            <div class="playback__bar">
-              <div class="current-progress"></div>
-            </div>
-            <p class="playback__beginning playback__end">4:10</p>
-          </div>
-        </div>
-        <div class="playback__volume">
-          <div class="playback__volume-icon"></div>
-          <div class="playback__bar playback__volume-bar">
-            <div class="current-progress playback__current-volume"></div>
-          </div>
-        </div> -->
+        
       </section>
 
-      <!-- <audio id="audio1" src="./assets/clip/instrumental.mp3" controls></audio> -->
     </main>
- 
+ <footer>This app was developed using the AI-generated sample audio clips. For personal use only.</footer>
     <script type="module" src="./js/main.js"></script>
 
   </body>

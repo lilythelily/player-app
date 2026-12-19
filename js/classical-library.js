@@ -43,6 +43,7 @@ export async function fetchClassicalLibrary() {
         isPlaying = true;
       } else {
         audio.pause();
+        isPlaying = false;
       }
       const card = e.target.closest(".library__card-wrapper");
       if (!card) return;
