@@ -48,6 +48,7 @@ export async function fetchJpopLibrary() {
         isPlaying = true;
       } else {
         audio.pause();
+        isPlaying = false;
       }
       const card = e.target.closest(".library__card-wrapper");
       if (!card) return;

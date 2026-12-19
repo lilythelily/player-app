@@ -6,6 +6,7 @@ import { fetchPodcastLibrary } from "./podcast-library.js";
 import { fetchLikedLibrary } from "./liked-songs-library.js";
 import { fetchJpopLibrary } from "./jpop-library.js";
 import { fetchClassicalLibrary } from "./classical-library.js";
+import { searchResults } from "./search.js";
 
 // ---create a new playlist ---
 
@@ -17,6 +18,7 @@ const newlistInput = playlistModal.querySelector("input");
 const errorMsg = playlistModal.querySelector("small");
 const libraryContainer = document.querySelector(".library__card-container");
 const toast = document.querySelector(".toast");
+const logo = document.querySelector(".top-logo");
 
 function hide(item) {
   item.classList.add("hide");
@@ -190,6 +192,47 @@ categoryTags.forEach((tag, index) => {
   });
 });
 
+// --- refresh screen ---
+
 refreshBtn.addEventListener("click", () => {
-  location.reload();
+  location.reload();  
 });
+
+logo.addEventListener('click', () => {
+  location.reload();
+})
+
+
+searchResults();
+
+
+// --- add track to playlist :  📌 does not work, need to fix!!---
+
+
+const addBtn = document.querySelector("#fav-btn");
+const addTrackModal = document.querySelector(".add-track-modal");
+const closeBtn = addTrackModal.querySelector(".close-btn");
+
+
+  addBtn.addEventListener("click", () => {
+    show(addTrackModal);
+    addTrackModal.classList.add("flex");
+  });
+
+addTrackModal.addEventListener('submit', (e) => {
+  e.defaultPrevented();
+  console.log('submit');
+  if (e.target === closeBtn) {
+    console.log('close');
+    hide(addTrackModal);
+    addTrackModal.classList.remove("flex");
+  }
+  })
+
+
+
+// closeBtn.addEventListener('click', () => {
+//   hide(addTrackModal);
+//   addTrackModal.classList.remove('flex');
+//   })
+ 
