@@ -1,4 +1,3 @@
-
 // --- fetch podcast shows data ---
 
 let podcastData = [];
@@ -15,7 +14,7 @@ export async function fetchPodcast(defaultShowId = 1) {
     podcastData = json.data ?? [];
 
     // --- populate data ---
-   
+
     const showCount = document.querySelector("#total02");
     if (showCount) {
       showCount.innerHTML = `${json.data.length} shows`;
@@ -23,7 +22,7 @@ export async function fetchPodcast(defaultShowId = 1) {
     setupAudioControls();
     renderShow(defaultShowId);
   } catch (error) {
-    console.error('failed to load', error);
+    console.error("failed to load", error);
   }
 }
 
@@ -50,19 +49,18 @@ function renderShowHeader(show) {
               <h1 class="list__title">${show.show}</h1>
               <p class="list__author">${show.creator}</p>
             </div></div>
-          <div class="remove"></div>
+    
 `;
   showContainer.append(newProgram);
 }
 
-    
 function renderEpisodes(show) {
   const episodeContainer = document.querySelector(".list__item-container");
   if (!episodeContainer) return;
 
   episodeContainer.innerHTML = "";
   const playbackContainer = document.querySelector(".playback__info");
-    
+
   show.episodes.forEach((episode) => {
     const newEpisode = document.createElement("div");
     newEpisode.innerHTML = "";
@@ -70,7 +68,9 @@ function renderEpisodes(show) {
           <div class="list__item">
             <div class="list__item-info-wrapper">
               <div class="list__item-img-title">
-                <div class="list__item-img" style="background-image: url('${show.coverUrl}')"></div>
+                <div class="list__item-img" style="background-image: url('${
+                  podcastData[currentShowId - 1].coverUrl
+                }')"></div>
                 <p class="list__item-title">
                   ${episode.title}</p>
               </div>
@@ -89,12 +89,14 @@ function renderEpisodes(show) {
           `;
 
     // --- update playback section ---
-    newEpisode.addEventListener('click', (e) => {
-      if (e.target.closest('.play-btn')) return;
+    newEpisode.addEventListener("click", (e) => {
+      if (e.target.closest(".play-btn")) return;
       if (!playbackContainer) return;
-  
+
       playbackContainer.innerHTML = `
-        <div class="list__item-img playback__img" style="background-image: url('${show.coverUrl}')"></div>
+        <div class="list__item-img playback__img" style="background-image: url('${
+          podcastData[currentShowId - 1].coverUrl
+        }')"></div>
           <div class="playback__text-wrapper">
             <p class="playback__episode">${episode.title}</p>
             <p class="playback__title">${episode.date}</p>
@@ -148,4 +150,3 @@ function setupAudioControls() {
     }
   });
 }
-
