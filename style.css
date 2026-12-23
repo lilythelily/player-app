@@ -403,47 +403,7 @@ small {
   opacity: 0.8;
 }
 
-/* --- lyrics panel --- */
-/* 
-.lyric-panel {
-  width: clamp(360px, 80vw, 640px);
-  background: linear-gradient(240deg, var(--navy-09), var(--navy-07));
-  padding: 16px 24px 24px 24px;
-  border-radius: var(--radius8);
-  border: 0.75px solid var(--navy-07);
-  position: absolute;
-  z-index: 20;
-  transform: translateX(-50%);
-  top: 24px;
-  left: 50%;
-  box-shadow: 10px 10px 40px rgba(0, 0, 0, 0.5);
-  max-height: 90vh;
-  overflow-y: scroll;
-}
 
-.close-btn-lyrics {
-  width: 24px;
-  height: 24px;
-  background: url("./assets/icons/close.svg");
-  background-repeat: no-repeat;
-  background-size: contain;
-  background-position: center;
-  float: right;
-}
-
-.lyric__title {
-  font-family: var(--secondary-ff);
-  font-size: 40px;
-  color: var(--pink-1);
-}
-
-article {
-  line-height: 180%;
-  color: var(--light-gray);
-  padding: 24px 0;
-  font-size: 20px;
-  width: 40%;
-} */
 
 /* --- search results --- */
 
@@ -729,6 +689,16 @@ h2 {
   box-shadow: var(--square-innerlight);
 }
 
+.list__title-img-new{
+    width: 80px;
+  height: 80px;
+  background: url("./assets/icons/feed.svg"), var(--pink-gradient);
+  background-repeat: no-repeat;
+  background-position: center;
+  border-radius: var(--radius8);
+  box-shadow: var(--square-innerlight);
+}
+
 .list__category {
   font-size: 12px;
   font-weight: var(--fw300);
@@ -943,6 +913,11 @@ h2 {
   background-repeat: no-repeat;
   background-position: center;
   border-radius: var(--radius100);
+}
+
+#new-artist-composer{
+  width: 100%;
+  text-wrap:nowrap;
 }
 
 .list__item {
