@@ -78,6 +78,8 @@ export async function fetchJPop() {
       `;
 
       tracksContainer.append(newTrack);
+
+      
       // --- play button control ---
       const smallPlayBtns = document.querySelectorAll(".play-btn-small");
       const audio = document.querySelector("audio");
@@ -98,7 +100,6 @@ export async function fetchJPop() {
         });
       });
 
-
       // ---  click track & update playback section ---
 
       const playbackContainer = document.querySelector(".playback__info");
@@ -110,12 +111,39 @@ export async function fetchJPop() {
             <p class="playback__episode">${track.title}</p>
             <p class="playback__title">${track.artist}</p>
           </div>
-          <button
-            type="button"
-            class="add-to-fav"
-            aria-label="Add to favorite"
-          ></button>
         `;
+      });
+
+      // ---delete from the list ---
+
+      const deleteToast = document.querySelector(".delete-toast");
+      const removeBtn = deleteToast.querySelector(".delete-btn");
+      const cancelBtn = deleteToast.querySelector(".cancel-btn");
+
+      function show(item) {
+        item.classList.remove("hide");
+      }
+      function hide(item) {
+        item.classList.add("hide");
+      }
+
+      tracksContainer.addEventListener("click", (e) => {
+        const deleteBtn = e.target.closest(".delete");
+        if (deleteBtn) {
+          const targetCard = deleteBtn.closest(".list__item");
+          if (targetCard) {
+            show(deleteToast);
+            deleteToast.addEventListener("click", (e) => {
+              if (e.target === removeBtn) {
+                hide(targetCard);
+                hide(deleteToast);
+              } else if (e.target === cancelBtn) {
+                hide(deleteToast);
+              }
+            });
+          }
+          return;
+        }
       });
     });
   } catch (error) {

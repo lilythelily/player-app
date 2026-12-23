@@ -61,11 +61,6 @@ export async function fetchClassicalLibrary() {
             <p class="playback__episode">${track.title}</p>
             <p class="playback__title">${track.composer}</p>
           </div>
-          <button
-            type="button"
-            class="add-to-fav"
-            aria-label="Add to favorite"
-          ></button>
         `;
     });
   } catch (error) {

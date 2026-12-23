@@ -101,11 +101,6 @@ function renderEpisodes(show) {
             <p class="playback__episode">${episode.title}</p>
             <p class="playback__title">${episode.date}</p>
           </div>
-          <button
-            type="button"
-            class="add-to-fav"
-            aria-label="Add to favorite"
-          ></button>
         `;
     });
     episodeContainer.append(newEpisode);

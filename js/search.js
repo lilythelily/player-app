@@ -1,4 +1,8 @@
-
+import {
+  addTrackToPlaylist,
+  refreshPlaylistSelect,
+  updateAsideTrackCounts,
+} from "./playlistStore.js";
 
 export async function searchResults() {
   try {
@@ -19,6 +23,80 @@ export async function searchResults() {
     const playbackContainer = document.querySelector(".playback__info");
     const audio = document.querySelector("audio");
 
+    // --- playback track and show modal ---
+
+    const addTrackModal = document.querySelector(".add-track-modal");
+    const overlay = document.querySelector(".overlay");
+    const closeBtn = addTrackModal.querySelector(".close-btn");
+    const select = addTrackModal.querySelector("#new-playlist__dropdown");
+    const toast = document.querySelector(".toast");
+    const defaultFavBtn = document.querySelector("#default-add-to-fav");
+
+    function getCurrentPlaybackTrack() {
+      const title =
+        playbackContainer
+          .querySelector(".playback__episode")
+          .textContent.trim() || "";
+      const displayedSubtitle = playbackContainer.querySelector('.playback__title').textContent.trim() || "";
+
+      const matched = results.find((item) => item.title === title && (item.artist === displayedSubtitle || item.composer === displayedSubtitle));
+
+      return {
+        title,
+        artist: matched?.artist ?? displayedSubtitle,
+        composer: matched?.composer ?? null,
+       };
+    }
+
+    function openAddTrackModal() {
+      if (!addTrackModal) return;
+      refreshPlaylistSelect(select);
+      show(addTrackModal);
+      addTrackModal.classList.add("flex");
+      if (overlay) {
+        show(overlay);
+      }
+    }
+
+    function closeAddTrackModal() {
+      if (!addTrackModal) return;
+      hide(addTrackModal);
+      addTrackModal.classList.remove("flex");
+      if (overlay) {
+        hide(overlay);
+      }
+    }
+
+    playbackContainer.addEventListener("click", (e) => {
+      if (e.target.closest(".add-to-fav") || e.target === defaultFavBtn) {
+        openAddTrackModal();
+      }
+    });
+
+    closeBtn.addEventListener("click", closeAddTrackModal);
+
+    addTrackModal.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const selectedPlaylist = select.value;
+      const track = getCurrentPlaybackTrack();
+
+      if (!selectedPlaylist || !track.title) return;
+
+      addTrackToPlaylist(selectedPlaylist, track);
+      updateAsideTrackCounts();
+      closeAddTrackModal();
+      searchInput.value = "";
+
+      if (toast) {
+        toast.classList.add("flex");
+        show(toast);
+        setTimeout(() => {
+          toast.classList.remove("flex");
+          hide(toast);
+        }, 3500);
+      }
+    });
+
     //   --- searchbox control ---
 
     function hide(item) {
@@ -28,7 +106,6 @@ export async function searchResults() {
     function show(item) {
       item.classList.remove("hide");
     }
-    // playbackContainer.innerHTML = "";
 
     // --- filter matches ---
 
@@ -53,6 +130,7 @@ export async function searchResults() {
           <button
             type="button"
             class="add-to-fav"
+            id="default-add-to-fav"
             aria-label="Add to favorite"
           ></button>
         `;
@@ -119,7 +197,7 @@ export async function searchResults() {
         target.classList.add("play-btn-small-pause");
         audio.play();
         isPlaying = true;
-      } else {
+      } else{
         audio.pause();
         target.classList.remove("play-btn-small-pause");
         isPlaying = false;
@@ -145,26 +223,6 @@ export async function searchResults() {
           ></button>
         `;
 
-      // --- add track to list---
-
-      const addBtn = playbackContainer.querySelector(".add-to-fav");
-      const addTrackModal = document.querySelector(".add-track-modal");
-      const closeBtn = addTrackModal.querySelector(".close-btn");
-      const select = addTrackModal.querySelector("#new-playlist__dropdown");
-
-      addBtn.addEventListener("click", () => {
-        show(addTrackModal);
-        addTrackModal.classList.add("flex");
-      });
-
-      addTrackModal.addEventListener("submit", (e) => {
-        e.preventDefault();
-        console.log(select.value);
-        if (e.target === closeBtn) {
-          hide(addTrackModal);
-          addTrackModal.classList.remove("flex");
-        } 
-      });
     });
   } catch (error) {
     console.error("failed to load", error);

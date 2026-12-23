@@ -62,11 +62,7 @@ if (!track) return;
             <p class="playback__episode">${track.title}</p>
             <p class="playback__title">${track.artist}</p>
           </div>
-          <button
-            type="button"
-            class="add-to-fav"
-            aria-label="Add to favorite"
-          ></button>
+          
         `;
     });
   } catch (error) {
