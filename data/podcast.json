@@ -4,7 +4,7 @@
       "id": 1,
       "show": "ill-advised by Bill Nighy",
       "creator": "EYEPOD Studios",
-      "cover-url": "../assets/cover/podcasts/ill-advised.png",
+      "coverUrl": "../assets/cover/podcasts/ill-advised.png",
       "episodes": [
         {
           "id": 101,
@@ -48,7 +48,7 @@
       "id": 2,
       "show": "Steve Allen - The Whole Show",
       "creator": "Global",
-      "cover-url": "../assets/cover/podcasts/steve-allen.png",
+      "coverUrl": "../assets/cover/podcasts/steve-allen.png",
       "episodes": [
         {
           "id": 101,
@@ -92,7 +92,7 @@
       "id": 3,
       "show": "Desert Island Discs: Archive",
       "creator": "BBC Radio 4",
-      "cover-url": "../assets/cover/podcasts/desert-island-archive.png",
+      "coverUrl": "../assets/cover/podcasts/desert-island-archive.png",
       "episodes": [
         {
           "id": 101,
@@ -136,7 +136,7 @@
       "id": 4,
       "show": "On the Road with Penguin Classics",
       "creator": "Penguin Random House UK",
-      "cover-url": "../assets/cover/podcasts/penguine.png",
+      "coverUrl": "../assets/cover/podcasts/penguine.png",
       "episodes": [
         {
           "id": 101,
@@ -180,7 +180,7 @@
       "id": 5,
       "show": "Elis James and John Robins",
       "creator": "Significant Productions",
-      "cover-url": "../assets/cover/podcasts/elis_john.png",
+      "coverUrl": "../assets/cover/podcasts/elis_john.png",
       "episodes": [
         {
           "id": 101,
@@ -224,7 +224,7 @@
       "id": 6,
       "show": "This Cultural Life",
       "creator": "BBC Radio 4",
-      "cover-url": "../assets/cover/podcasts/cultural-life.png",
+      "coverUrl": "../assets/cover/podcasts/cultural-life.png",
       "episodes": [
         {
           "id": 101,
@@ -268,7 +268,7 @@
       "id": 7,
       "show": "No Such Thing As a Fish",
       "creator": "No Such Thing As a Fish",
-      "cover-url": "../assets/cover/podcasts/no-such-thing.png",
+      "coverUrl": "../assets/cover/podcasts/no-such-thing.png",
       "episodes": [
         {
           "id": 101,
@@ -312,7 +312,7 @@
       "id": 8,
       "show": "Just One Thing with Michael Mosley",
       "creator": "BBC Radio 4",
-      "cover-url": "../assets/cover/podcasts/just-one-thing.png",
+      "coverUrl": "../assets/cover/podcasts/just-one-thing.png",
       "episodes": [
         {
           "id": 101,
