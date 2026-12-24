@@ -253,6 +253,8 @@ playlistModal.addEventListener("submit", (e) => {
 document.addEventListener("DOMContentLoaded", () => {
   renderPlaylists();
   updateAsideTrackCounts();
+  show(main);
+  hide(settingsSection);
 });
 
 // --- switch track panels ---
@@ -320,6 +322,30 @@ refreshBtn.addEventListener("click", () => {
 
 logo.addEventListener("click", () => {
   location.reload();
+  hide(settingsSection);
+  show(main);
 });
 
 searchResults();
+
+
+// --- settings screen control ---
+
+const profileIcon = document.querySelector(".profile-icon");
+const settingsSection = document.querySelector('.settings-section');
+const main = document.querySelector('main');
+const activeToggles = document.querySelectorAll(".settings__toggleBtn-active");
+
+profileIcon.addEventListener('click', () => {
+  hide(main);
+  show(settingsSection);
+})
+
+activeToggles.forEach(btn => {
+  btn.addEventListener('click', () => {
+    const circle = btn.firstElementChild;
+    btn.classList.toggle("settings__toggleBtn-inactive");
+    circle.classList.toggle('toggle-circle-inactive');
+  })
+})
+
